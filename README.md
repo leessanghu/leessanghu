@@ -40,12 +40,13 @@
 ### 🚀 Projects
 
 <details>
-<summary>Show (5)</summary>
+<summary>Show (6)</summary>
 
 <br>
 
 | Project | Task | Description | Stack |
 |---------|------|-------------|-------|
+| [StormBerth](https://github.com/leessanghu/stormberth-robust-optimization) | Combinatorial Optimization | Berth & quay crane scheduling for post-typhoon port backlogs (port time −19.5% vs. FCFS across 51 cases) | Python, SciPy (HiGHS), Gurobi |
 | [Dynamic Batter Weakness Maps](https://github.com/Deep-Learning-Batter-Weakness-2026Sp/Dynamic-Batter-Weakness-Maps-via-Pitch-Sequence-Transformers) | Sequence Classification | Dynamic batter weakness map generation via Pitch-sequence Transformer (Acc 0.698, ECE 0.016) | PyTorch, Statcast |
 | [KB-Agent-Project](https://github.com/leessanghu/KB-Agent-Project) | Agent Development | Multi-Agent system for foreign national financial onboarding (RAG · OCR) | TypeScript, FAISS |
 | JB Financial AI Agent | Agent Development | Financial document Q&A agent with tool-use & retrieval (🥇 21 / 518) | — |
