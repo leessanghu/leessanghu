@@ -56,6 +56,6 @@
 
 ---
 
-### 📬 Contact
+### 📝 Paper Reviews
 
 🌐 [leessanghu.github.io](https://leessanghu.github.io)
